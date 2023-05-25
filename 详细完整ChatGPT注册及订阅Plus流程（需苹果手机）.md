@@ -40,13 +40,13 @@
 
 填写生日，点击下一步
 
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/9.png
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/9.png)
 
 因为中国手机号无法进行发送验证码，所以需要一个接码平台进行注册，接码平台地址https://duanxin-jiema.com/，网址选择chatgpt，归属地选择英国，可以使用支付宝支付，此处花费2美刀
 
 ![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/10.png)
 
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/11.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/11.jpeg)
 
 填写验证码后完成chatgpt注册，自动会登陆进去，即可使用chatgpt3.5模型
 
@@ -64,63 +64,63 @@
 
 打开邮箱和手机输入验证码完成注册
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f5a0893a-d3f8-4f11-a276-1e7150b65cac/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/14.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a46a529a-f503-4091-a606-201c324065a3/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/15.png)
 
 完成注册后会进入后台，不要退出，接下来最重要的一步，点击”国家/地区“，选择”更改国家或地区“
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b70753d1-6da7-4302-81a7-58221541cffa/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/16.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2070cbe5-4556-450e-8424-53b327db5082/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/17.png)
 
 进入后确保你的付款方式为无，进入地址生成器网址：[https://www.meiguodizhi.com/，输入俄勒冈州Oregon（此为免税州地址，也可以输入[阿拉斯加州（Alaska）部分区域](https://www.usitrip.com/alaska/)、特拉华州（Delaware）、蒙大拿州（Montana）、[新罕布什尔州](https://www.usitrip.com/travel/666072.html)（New](https://www.meiguodizhi.com/%EF%BC%8C%E8%BE%93%E5%85%A5%E4%BF%84%E5%8B%92%E5%86%88%E5%B7%9EOregon%EF%BC%88%E6%AD%A4%E4%B8%BA%E5%85%8D%E7%A8%8E%E5%B7%9E%E5%9C%B0%E5%9D%80%EF%BC%8C%E4%B9%9F%E5%8F%AF%E4%BB%A5%E8%BE%93%E5%85%A5%5B%E9%98%BF%E6%8B%89%E6%96%AF%E5%8A%A0%E5%B7%9E%EF%BC%88Alaska%EF%BC%89%E9%83%A8%E5%88%86%E5%8C%BA%E5%9F%9F%5D(https://www.usitrip.com/alaska/)%E3%80%81%E7%89%B9%E6%8B%89%E5%8D%8E%E5%B7%9E%EF%BC%88Delaware%EF%BC%89%E3%80%81%E8%92%99%E5%A4%A7%E6%8B%BF%E5%B7%9E%EF%BC%88Montana%EF%BC%89%E3%80%81%5B%E6%96%B0%E7%BD%95%E5%B8%83%E4%BB%80%E5%B0%94%E5%B7%9E%5D(https://www.usitrip.com/travel/666072.html)%EF%BC%88New) Hampshire）和[[俄勒冈州](https://www.usitrip.com/travel/131977.html)](https://www.usitrip.com/travel/131977.html)（Oregon），生成后将对应信息填写到账单地址处
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/668079a3-9f7c-418d-80a6-69b068aa6e47/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/18.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a71be0a2-1234-4e85-9d97-ce79dc650fb5/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/19.png)
 
 填写完成后如图，无需填写公寓行，在”寄送地址“处勾选拷贝账单地址，点击”更新“即可，完成后关闭
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c9de9fb4-e151-44ab-ad3e-2405781a94f2/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/20.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/66bb79ad-6857-4505-ad9d-11190d0f4455/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/21.png)
 
 ### 3.2下载ChatGPT ios客户端
 
 打开手机app store，滑倒最底下，点击退出登陆，输入刚刚注册好的apple id和密码进行登陆，登陆完成后，搜索oneclick（手机vpn）和chatgpt下载
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7b818e19-f781-4f3a-99f8-09384260dc82/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/22.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c5c30c3f-b43f-4f92-b263-33d4bed4ede6/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/23.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4e1bfbeb-3299-4a32-8c60-68bd06259a23/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/24.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aece1859-15f4-4c69-bfc7-dac9204ef58c/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/25.png)
 
 第一次下载会提示检查，点击检查，点击同意条款与条件，点击下一步，完成后即可进行安装
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b8f6e23a-bb1b-4b76-8821-8e867fa77832/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/26.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e04819fc-c5e2-4271-b705-19d9eedf5b93/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/27.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/18828c94-7385-4785-a695-1aec102f3da7/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/28.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a8e8e150-fbd0-49f8-9109-bcdefbe67429/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/29.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8e91f536-bcd4-468b-82c8-3f27e924441e/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/30.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/91203d5e-9540-4216-b3f3-9d1e020d2407/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/31.png)
 
 打开onclick，点击订阅，订阅地址可找我咨询，订阅完成后线路选择美国西雅图，其他线路测试无法升级plus，会提示vpn，按照提示进行操作即可，打开后看手机左上角是否有vpn标识，有就连接成功
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5ee85f29-7e89-4352-a78e-7a6f4d11454b/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/32.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1108f5e2-6d94-41e4-a50e-d30e4bdb5fcd/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/33.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8e26e42d-b9f6-4181-9676-1ba6b1d4c43e/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/34.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6cc846a4-74da-4936-b315-1b40bee348b2/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/35.png)
 
 打开chatgpt进行登陆，选择通过谷歌账户登陆，完成登陆后可以在右上角setting查看目前账户详情
 

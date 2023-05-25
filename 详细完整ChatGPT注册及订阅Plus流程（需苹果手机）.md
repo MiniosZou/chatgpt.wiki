@@ -8,25 +8,25 @@
 
 预计费用：科学上网16元+接码地址2美刀+plus会员20美刀，共计175元左右
 
-![](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/53187b37-fada-4dd6-9ebc-5e866dbc37c3/Untitled.jpeg)
+![](https://github.com/MiniosZou/chatgpt/blob/main/1.jpeg)
 
 ## 1.注册新的谷歌邮箱（需科学上网）
 
 打开chrome浏览器，输入https://www.google.com/，点击右上角”登陆“，选择创建新账号
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2f92fdf6-2938-42b7-ace9-5da0ab7eaf1c/Untitled.png)
+![](https://github.com/MiniosZou/chatgpt/blob/main/2.jpeg)
 
 输入名称，用户名，密码进行创建
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/09c8a129-0f50-48fa-a2fb-33770db38201/Untitled.png)
+![](https://github.com/MiniosZou/chatgpt/blob/main/3.jpeg)
 
 下一步，选择中国手机号码，如果出现”无法验证手机号码”的提示，在右上角设置-语言-添加繁体中文并移到最上方，重新打开浏览器后进行注册
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5e5e89de-b34b-41f3-9471-ba9eeac3c724/Untitled.png)
+![](https://github.com/MiniosZou/chatgpt/blob/main/4.jpeg)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/db53230f-5ade-4b47-b11d-3aca8718b85f/Untitled.png)
+![](https://github.com/MiniosZou/chatgpt/blob/main/5.jpeg)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f308c34e-c6a8-4a09-b798-0357a5464e5c/Untitled.png)
+![](https://github.com/MiniosZou/chatgpt/blob/main/6.jpeg)
 
 填写完成后点击下一步，下一个页面点击跳过，最后点击我同意之后即可完成创建
 

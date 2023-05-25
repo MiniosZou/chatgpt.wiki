@@ -14,43 +14,43 @@
 
 打开chrome浏览器，输入https://www.google.com/，点击右上角”登陆“，选择创建新账号
 
-![](https://github.com/MiniosZou/chatgpt/blob/main/2.jpeg)
+![](https://github.com/MiniosZou/chatgpt/blob/main/2.png)
 
 输入名称，用户名，密码进行创建
 
-![](https://github.com/MiniosZou/chatgpt/blob/main/3.jpeg)
+![](https://github.com/MiniosZou/chatgpt/blob/main/3.png)
 
 下一步，选择中国手机号码，如果出现”无法验证手机号码”的提示，在右上角设置-语言-添加繁体中文并移到最上方，重新打开浏览器后进行注册
 
-![](https://github.com/MiniosZou/chatgpt/blob/main/4.jpeg)
+![](https://github.com/MiniosZou/chatgpt/blob/main/4.png)
 
-![](https://github.com/MiniosZou/chatgpt/blob/main/5.jpeg)
+![](https://github.com/MiniosZou/chatgpt/blob/main/5.png)
 
-![](https://github.com/MiniosZou/chatgpt/blob/main/6.jpeg)
+![](https://github.com/MiniosZou/chatgpt/blob/main/6.png)
 
 填写完成后点击下一步，下一个页面点击跳过，最后点击我同意之后即可完成创建
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/76e5b5de-e653-401c-80a2-89b502d50195/Untitled.png)
+![](https://github.com/MiniosZou/chatgpt/blob/main/7.png)
 
 ## 2.注册chatgpt账户
 
 打开网址：[https://chat.openai.com/auth/login，点击sign](https://chat.openai.com/auth/login%EF%BC%8C%E7%82%B9%E5%87%BBsign) up，选择continue with google
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3ded1da1-9fbf-450d-b172-be5c19312bbe/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/8.png)
 
 填写生日，点击下一步
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/05d36e7e-e798-412b-a203-fc2e6d1004bb/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/9.png
 
 因为中国手机号无法进行发送验证码，所以需要一个接码平台进行注册，接码平台地址https://duanxin-jiema.com/，网址选择chatgpt，归属地选择英国，可以使用支付宝支付，此处花费2美刀
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b33f8310-6add-4e7c-9dc1-8c2f14287010/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/10.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/933657a4-c57a-4dc0-9cfe-1e87192d3931/Untitled.jpeg)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/11.png)
 
 填写验证码后完成chatgpt注册，自动会登陆进去，即可使用chatgpt3.5模型
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/995c15e7-35ea-4ef4-9f94-168107117543/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/12.png)
 
 ## 3.ChatGPT订阅plus会员
 
@@ -60,7 +60,7 @@
 
 进入网址：[https://appleid.apple.com/account，注意国家地区必须选择美国！！！，邮箱填之前注册的谷歌邮箱即可](https://appleid.apple.com/account%EF%BC%8C%E6%B3%A8%E6%84%8F%E5%9B%BD%E5%AE%B6%E5%9C%B0%E5%8C%BA%E5%BF%85%E9%A1%BB%E9%80%89%E6%8B%A9%E7%BE%8E%E5%9B%BD%EF%BC%81%EF%BC%81%EF%BC%81%EF%BC%8C%E9%82%AE%E7%AE%B1%E5%A1%AB%E4%B9%8B%E5%89%8D%E6%B3%A8%E5%86%8C%E7%9A%84%E8%B0%B7%E6%AD%8C%E9%82%AE%E7%AE%B1%E5%8D%B3%E5%8F%AF)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cc0e5193-c092-4b3f-b489-15c4e718583b/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/13.png)
 
 打开邮箱和手机输入验证码完成注册
 

@@ -122,66 +122,66 @@
 
 打开chatgpt进行登陆，选择通过谷歌账户登陆，完成登陆后可以在右上角setting查看目前账户详情
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/99b700d3-954c-4972-bd9b-45369f975eab/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/36.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/04a4d55f-87c0-48f6-93d6-49b6478eb2a8/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/37.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/10c1063c-551b-4230-8041-d6e4675c913a/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/38.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a2a00489-d52d-42f3-974f-32c4d484e6e3/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/39.png)
 
 ### 3.3ChatGPT订阅Plus版本
 
 打开支付宝，选择左上角区域，选择北美洲-旧金山，切换区域到旧金山，点击搜索“出境”，选择第一个出境小程序，进入后点击“折扣礼卡”
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/df2d01b1-abf0-40e0-b7e1-e26dd517f3d1/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/40.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6bda2fde-5288-47b5-adf0-56ad7adf7774/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/41.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c04e57a5-606e-48a2-be74-7567800872fd/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/42.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/03b9a905-4c5f-4cfc-8fa8-4539d111a007/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/43.png)
 
 滑倒最底下，点击“更多”进入Pockyt Shop，搜索app，选择第一个app store礼品卡
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/caa4adc6-b724-445e-a4e7-d8899a88e19a/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/44.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f6e6aa0f-8a39-4e74-9d88-226ccbdac0d4/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/45.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/aa60af93-14bb-47ce-adfd-12b8867f5b31/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/46.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f319e1bb-104c-4ac8-bdd4-ea00b8638a73/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/47.png)
 
 ChatGPT的会员需要20美刀，购买20美刀礼品卡，第一次需要登陆，也用谷歌邮箱进行注册登陆即可，购买完成后点击订单查看，订单完成需要一定时间，之前测试需要5分钟，也有反馈说要第二天才能完成的，这个时候耐心等待一下，订单完成后进入查看自己的礼品卡号码，返回app store点击“兑换充值卡或代码”，将复制的礼品卡号码输入进去进行兑换
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/62cba93c-9318-4b93-a7f7-629575a07c4d/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/48.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/876f24b8-8c77-4321-8283-5baf1f69abbc/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/49.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5aee59cc-3a38-4143-882d-6612ab758f3a/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/50.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b76991db-e078-4262-acb3-97ce3161561d/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/51.png)
 
 这个时候账户就有20美刀的金额了，即可前往chatgpt去进行升级，chatgpt进入settings界面，点击Upgrade to ChatGPT Plus，点击subscribe，如果没有出现其他提示就可以激活成功了，如果像我一样提示了error，则需要和苹果客户进行简单的沟通
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f7a585b9-a0db-4ee2-b164-160787922cbb/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/52.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/237a0117-b3a7-40b5-a4a8-43e1bae7aa27/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/53.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/eaad5a03-5ebe-45bb-92f8-38e9fbcf3898/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/54.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6c502673-b934-444f-8d21-da23b9b50c3b/Untitled.jpeg)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/55.png)
 
 ### 3.4与apple客服沟通处理问题
 
 进入网址：[https://getsupport.apple.com/solutions，选择语言英语，登陆后选择设备，选择“subscriptions&purchases”，选择“unable](https://getsupport.apple.com/solutions%EF%BC%8C%E9%80%89%E6%8B%A9%E8%AF%AD%E8%A8%80%E8%8B%B1%E8%AF%AD%EF%BC%8C%E7%99%BB%E9%99%86%E5%90%8E%E9%80%89%E6%8B%A9%E8%AE%BE%E5%A4%87%EF%BC%8C%E9%80%89%E6%8B%A9%E2%80%9Csubscriptions&purchases%E2%80%9D%EF%BC%8C%E9%80%89%E6%8B%A9%E2%80%9Cunable) to purchases”，点击continue，划到低，选择chat，等待客户上线反馈问题即可，如果英语不精通，可以通过chatgpt进行翻译沟通，客户都比较nice，基本5分钟就能处理完成，处理的时候记得把截图给客户附上，我当时的问题反馈“我在chatgpt订阅plus会员提示不成功，能否帮我排查一下问题”，如果客户需要我们提供support PIN，可以在https://appleid.apple.com/account/manage网址左下角获取到
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/291098b1-df05-4d14-83a3-ff7e4f6a7c55/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/56.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/02b5f185-82a4-4e8b-b555-ac8e6e2e9335/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/57.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f8b70f44-e46a-4314-942a-ced4377e60a5/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/58.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/cda7b563-bad1-479f-a08a-a4c328f8e556/Untitled.png)
+![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/59.png)
 
 到此就全部完成了，如果想要手机客户端运行联网和插件，需要在网页上把联网和插件选择好新建一个chat后，再在手机上选择history就可以使用联网功能了，有任何问题可以通过知识星球联系我

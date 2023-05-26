@@ -22,9 +22,7 @@
 
 下一步，选择中国手机号码，如果出现”无法验证手机号码”的提示，在右上角设置-语言-添加繁体中文并移到最上方，重新打开浏览器后进行注册
 
-![](https://github.com/MiniosZou/chatgpt/blob/main/4.png)
-
-![](https://github.com/MiniosZou/chatgpt/blob/main/5.png)
+![](https://github.com/MiniosZou/chatgpt/blob/main/4.png) ![](https://github.com/MiniosZou/chatgpt/blob/main/5.png)
 
 ![](https://github.com/MiniosZou/chatgpt/blob/main/6.png)
 

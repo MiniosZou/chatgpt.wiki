@@ -88,89 +88,37 @@
 
 打开手机app store，滑倒最底下，点击退出登陆，输入刚刚注册好的apple id和密码进行登陆，登陆完成后，搜索oneclick（手机vpn）和chatgpt下载
 
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/22.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/23.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/24.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/25.png)
+![](https://raw.githubusercontent.com/MiniosZou/FigureBed/master/20230527122722.png)
 
 第一次下载会提示检查，点击检查，点击同意条款与条件，点击下一步，完成后即可进行安装
 
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/26.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/27.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/28.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/29.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/30.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/31.png)
+![](https://raw.githubusercontent.com/MiniosZou/FigureBed/master/20230527122742.png)
 
 打开onclick，点击订阅，订阅地址可找我咨询，订阅完成后线路选择美国西雅图，其他线路测试无法升级plus，会提示vpn，按照提示进行操作即可，打开后看手机左上角是否有vpn标识，有就连接成功
 
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/32.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/33.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/34.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/35.png)
+![](https://raw.githubusercontent.com/MiniosZou/FigureBed/master/20230527122814.png)
 
 打开chatgpt进行登陆，选择通过谷歌账户登陆，完成登陆后可以在右上角setting查看目前账户详情
 
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/36.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/37.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/38.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/39.png)
+![](https://raw.githubusercontent.com/MiniosZou/FigureBed/master/20230527122826.png)
 
 ### 3.3ChatGPT订阅Plus版本
 
 打开支付宝，选择左上角区域，选择北美洲-旧金山，切换区域到旧金山，点击搜索“出境”，选择第一个出境小程序，进入后点击“折扣礼卡”
 
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/40.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/41.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/42.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/43.png)
+![](https://raw.githubusercontent.com/MiniosZou/FigureBed/master/20230527122836.png)
 
 滑倒最底下，点击“更多”进入Pockyt Shop，搜索app，选择第一个app store礼品卡
 
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/44.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/45.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/46.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/47.png)
+![](https://raw.githubusercontent.com/MiniosZou/FigureBed/master/20230527122848.png)
 
 ChatGPT的会员需要20美刀，购买20美刀礼品卡，第一次需要登陆，也用谷歌邮箱进行注册登陆即可，购买完成后点击订单查看，订单完成需要一定时间，之前测试需要5分钟，也有反馈说要第二天才能完成的，这个时候耐心等待一下，订单完成后进入查看自己的礼品卡号码，返回app store点击“兑换充值卡或代码”，将复制的礼品卡号码输入进去进行兑换
 
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/48.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/49.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/50.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/51.png)
+![](https://raw.githubusercontent.com/MiniosZou/FigureBed/master/20230527122902.png)
 
 这个时候账户就有20美刀的金额了，即可前往chatgpt去进行升级，chatgpt进入settings界面，点击Upgrade to ChatGPT Plus，点击subscribe，如果没有出现其他提示就可以激活成功了，如果像我一样提示了error，则需要和苹果客户进行简单的沟通
 
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/52.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/53.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/54.png)
-
-![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/55.png)
+![](https://raw.githubusercontent.com/MiniosZou/FigureBed/master/20230527122804.png)
 
 ### 3.4与apple客服沟通处理问题
 

@@ -8,7 +8,7 @@
 
 预计费用：科学上网16元+接码地址2美刀+plus会员20美刀，共计175元左右
 
-![](https://github.com/MiniosZou/chatgpt/blob/main/1.jpeg)
+![](https://raw.githubusercontent.com/MiniosZou/FigureBed/master/1.jpeg)
 
 ## 1.注册新的谷歌邮箱（需科学上网）
 

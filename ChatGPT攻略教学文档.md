@@ -1,1 +1,1 @@
-# 
+# [【保姆级教程】完整ChatGPT注册及订阅Plus流程（需苹果手机）](https://github.com/MiniosZou/chatgpt/wiki/%E3%80%90%E4%BF%9D%E5%A7%86%E7%BA%A7%E6%95%99%E7%A8%8B%E3%80%91%E5%AE%8C%E6%95%B4ChatGPT%E6%B3%A8%E5%86%8C%E5%8F%8A%E8%AE%A2%E9%98%85Plus%E6%B5%81%E7%A8%8B%EF%BC%88%E9%9C%80%E8%8B%B9%E6%9E%9C%E6%89%8B%E6%9C%BA%EF%BC%89)

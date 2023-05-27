@@ -72,7 +72,7 @@
 
 ![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/17.png)
 
-进入后确保你的付款方式为无，进入地址生成器网址：[https://www.meiguodizhi.com/，输入俄勒冈州Oregon（此为免税州地址，也可以输入[阿拉斯加州（Alaska）部分区域](https://www.usitrip.com/alaska/)、特拉华州（Delaware）、蒙大拿州（Montana）、[新罕布什尔州](https://www.usitrip.com/travel/666072.html)（New](https://www.meiguodizhi.com/%EF%BC%8C%E8%BE%93%E5%85%A5%E4%BF%84%E5%8B%92%E5%86%88%E5%B7%9EOregon%EF%BC%88%E6%AD%A4%E4%B8%BA%E5%85%8D%E7%A8%8E%E5%B7%9E%E5%9C%B0%E5%9D%80%EF%BC%8C%E4%B9%9F%E5%8F%AF%E4%BB%A5%E8%BE%93%E5%85%A5%5B%E9%98%BF%E6%8B%89%E6%96%AF%E5%8A%A0%E5%B7%9E%EF%BC%88Alaska%EF%BC%89%E9%83%A8%E5%88%86%E5%8C%BA%E5%9F%9F%5D(https://www.usitrip.com/alaska/)%E3%80%81%E7%89%B9%E6%8B%89%E5%8D%8E%E5%B7%9E%EF%BC%88Delaware%EF%BC%89%E3%80%81%E8%92%99%E5%A4%A7%E6%8B%BF%E5%B7%9E%EF%BC%88Montana%EF%BC%89%E3%80%81%5B%E6%96%B0%E7%BD%95%E5%B8%83%E4%BB%80%E5%B0%94%E5%B7%9E%5D(https://www.usitrip.com/travel/666072.html)%EF%BC%88New) Hampshire）和[[俄勒冈州](https://www.usitrip.com/travel/131977.html)](https://www.usitrip.com/travel/131977.html)（Oregon），生成后将对应信息填写到账单地址处
+进入后确保你的付款方式为无，进入地址生成器网址：https://www.meiguodizhi.com/，输入俄勒冈州Oregon（此为免税州地址，也可以输入[阿拉斯加州（Alaska）部分区域](https://www.usitrip.com/alaska/)、特拉华州（Delaware）、蒙大拿州（Montana）、[新罕布什尔州](https://www.usitrip.com/travel/666072.html)（New Hampshire）和[俄勒冈州](https://www.usitrip.com/travel/131977.html)（Oregon），生成后将对应信息填写到账单地址处
 
 ![Untitled](https://github.com/MiniosZou/chatgpt/blob/main/18.png)
 
